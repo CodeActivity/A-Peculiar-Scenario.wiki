@@ -6,11 +6,8 @@
 * Text-Based!
 * Python Programmed!
 
-`print("Welcome to the Wiki.")
-print("")
-print("Use the wiki to understand more about how to use the game")
-print("")
-print("We hope you enjoy!")`
+Welcome to the Wiki. Use the wiki to understand more about how to use the game.
+We hope you enjoy!
 
 
 ***
